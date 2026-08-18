@@ -25,6 +25,7 @@ description: >- # this means to ignore newlines until "baseurl:"
 baseurl: "/portfolio-stage"
 domain: marthings.github.io
 url: "https://marthings.github.io"
+permalink: pretty
 
 # Theme settings
 theme: null
