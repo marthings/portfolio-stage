@@ -249,6 +249,18 @@
     }
   }
 
+
+
+  .placeholder-frame {
+    min-height: 16rem;
+    background: color-mix(in srgb, currentColor 8%, transparent);
+    border: 2px dashed color-mix(in srgb, currentColor 28%, transparent);
+  }
+
+  figcaption.case-paragraph {
+    font-style: italic;
+  }
+
 @layer animations {
   @keyframes fade-in-down {
     from {

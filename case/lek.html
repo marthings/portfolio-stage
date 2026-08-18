@@ -2,37 +2,65 @@
 title: Lektionsaktiviteter
 layout: default
 exclude: true
-class: case bg-case-blue
+class: case bg-case-blue text-case-blue
 transition: lek-card
 ---
 <article class="case-article case2">
   <h1 class="case-title mt-5 mb-2">Lektionsaktiviteter</h1>
-  <p class="mb-8"><strong>Roll:</strong> UX, UI</p>
 
-  <h2 class="mb-4">Uppstartsworkshop</h2>
-  <img src="{{ '/assets/images/lek-workshop.png' | relative_url }}" alt="Lektionsaktiviteter" class="rounded-lg mb-8">
-  <h2 class="mb-4">Hur en aktivitet kan se ut</h2>
-  <img src="{{ '/assets/images/lek-struktur.png' | relative_url }}" alt="Lektionsaktiviteter" class="rounded-lg mb-8">
+  <p class="case-intro lead mb-2">Ett gemensamt inslag i klassrummet på Natur &amp; Kulturs digitala läromedel. Jag designade konceptet, byggblocken och hur samma aktivitet funkar i både Diginok och NOKflex.</p>
+  <p class="mb-8"><strong>Roll:</strong> UX, UI, Facilitator</p>
 
-  <div class="grid grid-cols-1 grid-cols-2-lg gap-4">
+  <h2 class="mb-2">Workshop</h2>
+  <p class="case-paragraph mb-4">Research med lärare. Skav idag: LMS:et begränsar, det behövs mer struktur, olika enheter i samma klass.</p>
+  <img src="{{ '/assets/images/lek-workshop.png' | relative_url }}" alt="Uppstartsworkshop för lektionsaktiviteter" class="rounded-lg mb-4">
+  <figure class="mb-8">
+    <div class="placeholder-frame rounded-lg" role="img" aria-label="Placeholder. FigJam med researchkluster."></div>
+    <figcaption class="case-paragraph">Placeholder. FigJam-tavlan med varför, skav och värdet i klassrummet. Gula lappar plus foto från den fysiska workshopen.</figcaption>
+  </figure>
+
+  <h2 class="mb-2">Byggblock</h2>
+  <p class="case-paragraph mb-4">En aktivitet byggs av samma komponenter. Start, instruktion, quiz, media, diskussion, inlämning, summering.</p>
+  <img src="{{ '/assets/images/lek-struktur.png' | relative_url }}" alt="Struktur för en lektionsaktivitet" class="rounded-lg mb-4">
+  <figure class="mb-8">
+    <div class="placeholder-frame rounded-lg" role="img" aria-label="Placeholder. Karta över byggblocken."></div>
+    <figcaption class="case-paragraph">Placeholder. Kartan över modulerna. Gråa UI-block och orange lappar för lärarens styrning, till exempel när svar ska visas.</figcaption>
+  </figure>
+
+  <h2 class="mb-2">Två flöden</h2>
+  <p class="case-paragraph mb-4">Begrepp är enskilt svar, diskussion, samma fråga igen. Problemlösning lägger till film, ledtrådar och inlämning i grupp. Läraren släpper nästa steg. Eleven ser inte svarsrutan förrän då.</p>
+  <figure class="mb-8">
+    <div class="placeholder-frame rounded-lg" role="img" aria-label="Placeholder. Flöden för begrepp och problemlösning."></div>
+    <figcaption class="case-paragraph">Placeholder. De två flödena. Begrepp överst, problemlösning under. Lila processsteg och orangea moduler.</figcaption>
+  </figure>
+
+  <h2 class="mb-2">I klassrummet</h2>
+  <p class="case-paragraph mb-4">Läraren ser vilka som svarat. Efteråt visar läraren resultatet före och efter diskussion.</p>
+  <div class="grid grid-cols-1 grid-cols-2-lg gap-4 mb-8">
     <div>
       <h3 class="mb-4">Elev svarar enskilt</h3>
-      <img src="{{ '/assets/images/lek-elev.png' | relative_url }}" alt="Lektionsaktiviteter" class="rounded-lg mb-8">
+      <img src="{{ '/assets/images/lek-elev.png' | relative_url }}" alt="Elevvy där eleven svarar på en fråga" class="rounded-lg mb-8">
     </div>
     <div>
       <h3 class="mb-4">Lärare ser att elever svarar</h3>
-      <img src="{{ '/assets/images/lek-larare.png' | relative_url }}" alt="Lektionsaktiviteter" class="rounded-lg mb-8">
-    </div>
-
-    <div>
-      <h3 class="mb-4">Efter svar inväntar elever en summering av läraren</h3>
-      <img src="{{ '/assets/images/lek-summering-elev.png' | relative_url }}" alt="Lektionsaktiviteter" class="rounded-lg mb-8">
+      <img src="{{ '/assets/images/lek-larare.png' | relative_url }}" alt="Lärarvy med översikt över vilka som svarat" class="rounded-lg mb-8">
     </div>
     <div>
-      <h3 class="mb-4">Läraren presenterar resultatet före och efter diskussion</h3>
-      <img src="{{ '/assets/images/lek-summering-larare.png' | relative_url }}" alt="Lektionsaktiviteter" class="rounded-lg mb-8">
+      <h3 class="mb-4">Elev väntar på summering</h3>
+      <img src="{{ '/assets/images/lek-summering-elev.png' | relative_url }}" alt="Elevvy efter svar, väntar på lärarens genomgång" class="rounded-lg mb-8">
     </div>
-    
-    
+    <div>
+      <h3 class="mb-4">Läraren visar resultatet</h3>
+      <img src="{{ '/assets/images/lek-summering-larare.png' | relative_url }}" alt="Lärarvy som presenterar resultatet före och efter diskussion" class="rounded-lg mb-8">
+    </div>
   </div>
+
+  <h2 class="mb-2">En modal, två CMS</h2>
+  <p class="case-paragraph mb-4">Samma skapa- och redigera-vy i Diginok och NOKflex. Plattformen stylar listan per yta.</p>
+  <figure class="mb-8">
+    <div class="placeholder-frame rounded-lg" role="img" aria-label="Placeholder. Karta över CMS, modal och plattform."></div>
+    <figcaption class="case-paragraph">Placeholder. Kartan med Diginok CMS, NOKflex CMS, den gemensamma modalen och plattformen.</figcaption>
+  </figure>
+
+  <a href="{{ '/' | relative_url }}" class="link">Tillbaka till alla case</a>
 </article>
